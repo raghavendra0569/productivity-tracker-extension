@@ -1,0 +1,25 @@
+body {
+
+width:250px;
+
+padding:20px;
+
+text-align:center;
+
+font-family:Arial;
+}
+
+button {
+
+padding:10px;
+
+cursor:pointer;
+
+border:none;
+
+background:#4facfe;
+
+color:white;
+
+border-radius:8px;
+}
